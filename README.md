@@ -54,3 +54,7 @@ Tests: `python -m pytest -q`
 4. Run `python collect.py login client_secret.json` once, then `python collect.py` every day (I use Windows Task Scheduler), and open the page with `streamlit run dashboard.py`.
 
 The program only asks for read-only permissions. `catalog.csv`, the saved sign-in (`secrets/`), the data (`data/`) and `client_secret*.json` are in `.gitignore`.
+
+## License
+
+[MIT](LICENSE)
