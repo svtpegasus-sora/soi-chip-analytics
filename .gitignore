@@ -1,0 +1,10 @@
+# The real video list (unreleased titles) and private notes never go to GitHub.
+catalog.csv
+HUONG-DAN.md
+
+.venv/
+secrets/
+data/
+client_secret*.json
+__pycache__/
+.pytest_cache/

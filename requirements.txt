@@ -1,0 +1,8 @@
+duckdb==2.0.1
+streamlit==1.69.0
+pandas==3.1.2
+altair==6.4.0
+requests==2.34.2
+google-auth-oauthlib==1.6.0
+tzdata
+pytest==9.2.0
